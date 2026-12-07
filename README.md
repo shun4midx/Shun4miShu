@@ -39,9 +39,11 @@ CONFLICTING_BOTS="<Any conflicting bot usernames including the discriminator>","
 ```cmd
 mkdir build && cd build
 cmake ..
-cmake --build . --target shun4mishu -j10
+cmake --build . --target shun4mishu -j4
 ./shun4mishu
 ```
+
+Note that you may adjust the number of parallel build jobs (`-j4`) depending on your device's available resources. For example, I use `-j2` on my raspberry pi, but use `-j10` on my MacBook.
 
 And your bot should run properly, if given the correct perms!
 
