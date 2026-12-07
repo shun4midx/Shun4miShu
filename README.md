@@ -36,7 +36,7 @@ CONFLICTING_BOTS="<Any conflicting bot usernames including the discriminator>","
 ```
 
 3. Type the following CMake commands (If you don't have it, please check out how to install CMake):
-```cmd
+```bash
 mkdir build && cd build
 cmake ..
 cmake --build . --target shun4mishu -j4
