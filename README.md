@@ -25,10 +25,7 @@ git clone https://github.com/shun4midx/Shun4miShu
 cd Shun4miShu
 ```
 
-1. Clone the DPP repo to build from source with CMake (If you don't have it, please check out how to install CMake):
-```cmd
-git clone https://github.com/brainboxdotcc/DPP
-```
+1. [Install DPP](https://dpp.dev/installing.html) by following the instructions for your platform, if you haven't already done so.
 
 2. Create a `.env` file, and type in the following, but replace it with your relevant details without the <>:
 ```env
@@ -38,7 +35,7 @@ BOT_USERNAME="<Your bot username including the discriminator>"
 CONFLICTING_BOTS="<Any conflicting bot usernames including the discriminator>","<like this>"
 ```
 
-3. Type the following CMake commands:
+3. Type the following CMake commands (If you don't have it, please check out how to install CMake):
 ```cmd
 mkdir build && cd build
 cmake ..
